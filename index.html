@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized Cardiology Care (Simulation)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Adaptive Personalized Cardiology Care</h1>
+        <div class="patient-info">
+            <strong>Patient:</strong> Afzal(ID: 73920)
+        </div>
+    </header>
+
+    <main class="dashboard-grid">
+
+        <div class="card live-vitals">
+            <h2><span class="dot"></span> Live Vitals</h2>
+            <div class="vital-item">
+                <span class="vital-label">Heart Rate</span>
+                <span class="vital-value" id="heart-rate">80</span> bpm
+            </div>
+            <div class="vital-item">
+                <span class="vital-label">Blood Pressure</span>
+                <span class="vital-value" id="blood-pressure">120/80</span> mmHg
+            </div>
+            <div class="vital-item">
+                <span class="vital-label">SpO2</span>
+                <span class="vital-value" id="spo2">98</span> %
+            </div>
+        </div>
+
+        <div class="card chart-container">
+            <h2>Simulated ECG (Heart Rate Trend)</h2>
+            <canvas id="ecgChart"></canvas>
+        </div>
+
+        <div class="card ai-prediction">
+            <h2>AI-Driven Prediction (Objective 4)</h2>
+            <div class="prediction-item">
+                <span class="prediction-label">Current Status</span>
+                <span class="prediction-value status" id="patient-status">Stable</span>
+            </div>
+            <div class="prediction-item">
+                <span class="prediction-label">Predicted Risk Level</span>
+                <span class="prediction-value risk" id="risk-level">Low</span>
+            </div>
+            <div class="prediction-item">
+                <span class="prediction-label">Treatment Recommendation</span>
+                <p id="recommendation">Continue routine monitoring.</p>
+            </div>
+        </div>
+
+        <div class="card data-log">
+            <h2>Data Log (Objective 3: Continuous Feedback)</h2>
+            <ul id="event-log">
+            </ul>
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
